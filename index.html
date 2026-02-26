@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Markedsutvikler — Profesjonelle nettsider</title>
+  <meta name="description" content="Profesjonelle nettsider laget for små bedrifter i Østfold. Design, struktur og synlighet." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="frame">
+    <header class="header">
+      <div class="wrap header__inner">
+        <a class="brand" href="#top" aria-label="Markedsutvikler">
+          <img class="brand__logo" src="assets/logo-icon.png" alt="">
+          <span class="brand__text">MARKEDSUTVIKLER</span>
+        </a>
+
+        <nav class="nav">
+          <a href="#tjenester">Tjenester</a>
+          <a href="#demo">Demo</a>
+          <a href="#case">Case</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+
+        <a class="btn btn--primary" href="#kontakt">Få gratis vurdering</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__veil" aria-hidden="true"></div>
+
+        <div class="wrap hero__inner">
+          <div class="hero__left">
+            <div class="kicker">Østfold · Små bedrifter · Modern web</div>
+
+            <h1 class="h1">
+              Profesjonelle nettsider.<br>
+              Laget for små bedrifter.
+            </h1>
+
+            <p class="lead">
+              Moderne, raske og brukervennlige nettsider som gir synlighet og resultater.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#kontakt">Få gratis vurdering</a>
+              <a class="link" href="#demo">Se hvordan →</a>
+            </div>
+
+            <aside class="offer" aria-label="Launch program">
+              <div class="offer__title">Design.<br><strong>Struktur.</strong> Synlighet.</div>
+              <div class="offer__price">10 000 kr <span>(eks. mva)</span></div>
+              <div class="offer__meta">7 dager levering</div>
+              <a class="btn btn--primary btn--small" href="#kontakt">Få gratis vurdering</a>
+            </aside>
+          </div>
+
+          <div class="hero__right">
+            <img class="devices" src="assets/devices.png" alt="Nettside på laptop og mobil">
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
+        <div class="wrap">
+          <h2 class="section__title">Ferdige, profesjonelle nettsider</h2>
+
+          <div class="grid2">
+            <div class="card">
+              <div class="card__label">Demo</div>
+              <div class="card__fill"></div>
+            </div>
+            <div class="card">
+              <div class="card__label">Pilot</div>
+              <div class="card__fill"></div>
+            </div>
+          </div>
+
+          <div class="cta" id="kontakt">
+            <h3>Klar for en profesjonell start?</h3>
+            <a class="btn btn--primary" href="#top">Få gratis vurdering</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tjenester">
+        <div class="wrap"><h2 class="section__title">Tjenester</h2></div>
+      </section>
+
+      <section class="section" id="case">
+        <div class="wrap"><h2 class="section__title">Case</h2></div>
+      </section>
+
+      <footer class="footer">
+        <div class="wrap footer__inner">
+          <div class="footer__brand">
+            <img src="assets/logo-icon.png" alt="">
+            <span>MARKEDSUTVIKLER</span>
+          </div>
+          <div class="footer__links">
+            <a href="#tjenester">Tjenester</a>
+            <a href="#demo">Demo</a>
+            <a href="#case">Case</a>
+            <a href="#kontakt">Kontakt</a>
+          </div>
+          <div class="footer__copy">© <span id="y"></span></div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
